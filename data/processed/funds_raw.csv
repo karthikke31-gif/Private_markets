@@ -1,0 +1,29 @@
+fund_name,firm_name,vintage_year,fund_size,currency,focus,geography,announced_date,source_url,source_type,notes
+Blackstone Capital Partners IX,Blackstone,2023,$22bn,USD,Buyout,Global,2023-04-18,https://www.blackstone.com/press-releases,Press release,
+Blackstone Capital Partners 9,BlackStone,2023,"22,000,000,000",USD,Private Equity,Global,18 Apr 2023,https://www.blackstone.com/news,Official website,duplicate style record
+KKR North America Fund XIV,KKR,2024,$20 billion,USD,Buyout,North America,2024/06/03,https://ir.kkr.com/news,Investor relations,
+North America Fund 14,kkr & co.,2024,20bn,USD,PE,,Jun 3 2024,https://www.kkr.com/press,Press release,
+Carlyle Partners VIII,Carlyle Group,2022,$22.0bn,USD,Buyout,Global,2022-11-07,https://www.carlyle.com/media-room,Official website,
+Carlyle Partners 8,The Carlyle Group,2022,22bn,USD,Private Equity,Worldwide,07/11/2022,https://www.carlyle.com/news,Press release,
+Apollo Fund X,Apollo Global Management,2025,--,USD,Credit,Global,2025-02-14,https://www.apollo.com/news,Press release,size not disclosed
+Apollo Credit Fund 10,Apollo Global Mgmt.,2025,,USD,Credit,Global,14 Feb 2025,https://www.apollo.com/insights,Official website,
+TPG Partners X,TPG,2024,$6.5bn,USD,Growth,Global,2024-09-30,https://www.tpg.com/news,Official website,
+TPG Partners 10,TPG Inc,2024,6.5 Bn,USD,Growth Equity,Global,30/09/2024,https://www.tpg.com/press,Press release,
+Warburg Pincus Global Growth 15,Warburg Pincus,2023,$14.2bn,USD,Growth,Global,2023-08-21,https://warburgpincus.com/news,Official website,
+Global Growth XV,Warburg Pincus LLC,2023,14.2 billion USD,USD,Growth Equity,Global,21 Aug 2023,https://warburgpincus.com/media,Press release,
+Bain Capital Fund XIV,Bain Capital,2021,$15bn,USD,Multi-strategy,Global,2021-05-12,https://www.baincapital.com/news,Official website,
+Fund XIV,Bain Capital LP,2021,15.0 billion,USD,PE,Global,12/05/2021,https://baincapital.com/press,Press release,missing firm in fund name
+General Atlantic Partners 12,General Atlantic,2024,$8.5bn,USD,Growth,Global,2024-01-25,https://www.generalatlantic.com/press,Official website,
+Partners XII,General Atlantic LLC,2024,8.5B,USD,Growth Equity,Global,25 Jan 2024,https://generalatlantic.com/news,Press release,
+Sequoia Fund 2024,Sequoia Capital,2024,$7.0bn,USD,VC,Global,2024-03-11,https://www.sequoiacap.com/updates,Official website,
+Sequoia 2024 Fund,Sequoia Capital,2024,7bn USD,USD,Venture,Global,11 Mar 2024,https://www.sequoiacap.com/news,Press release,
+Accel Growth Fund VIII,Accel,2023,$4bn,USD,VC,US / Global,2023-07-19,https://www.accel.com/updates,Official website,
+Accel Growth Fund 8,ACCEL,2023,4.0 billion,USD,Venture Capital,United States,19/07/2023,https://accel.com/news,Press release,
+Vision Fund 3,SoftBank Vision Fund,2024,$55bn,USD,Late-stage VC,Global,2024-06-01,https://visionfund.com/news,Official website,
+Vision Fund III,SoftBank Vision Fund II,2024,55 billion USD,USD,VC,Global,01 Jun 2024,https://visionfund.com/press,Press release,
+Advent Flagship Fund 12,Advent International,2024,$25bn,USD,Buyout,Global,2024-10-09,https://adventinternational.com/news,Official website,
+Flagship Fund XII,Advent Intl.,2024,25.0bn,USD,Private Equity,Global,09 Oct 2024,https://adventinternational.com/press,Press release,
+Everstone IV,Everstone Capital,2022,"₹10,000 crore",INR,Private Equity,India / SEA,2022-08-22,https://www.everstonecapital.com/news,Official website,non-USD denomination
+Everstone Fund IV,Everstone Capital Advisors,2022,1.2 Bn USD,USD,PE,India,22 Aug 2022,https://everstonecapital.com/media,Press release,
+ChrysCapital X,ChrysCapital,2023,$2.8bn,USD,Growth Equity,India,2023-12-05,https://www.chryscapital.com/updates,Official website,
+ChrysCapital 10,Chrys Capital,2023,2.8bn,USD,Growth,India,05/12/2023,https://chryscapital.com/news,Press release,

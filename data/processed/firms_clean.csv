@@ -1,0 +1,29 @@
+firm_name,website,hq,founded_year,aum,focus,latest_fund,latest_fund_size,notable_deal,source_url,source_type,notes,aum_clean
+Blackstone,https://www.blackstone.com,"New York, USA",1985,$1.2T,Private Equity / Real Estate,Blackstone Capital Partners IX,$22bn,Crescent Energy,https://www.blackstone.com/insights/,Official website,Duplicate style reference source,1200000000000.0
+BlackStone,www.blackstone.com,"New York, United States",1985/,"1,200,000,000,000",private equity,Blackstone Capital Partners IX,22 billion USD,Crescent Energy (2025),https://www.blackstone.com/press-releases,Press release,typo in firm name,1200000000000.0
+KKR,https://www.kkr.com,"New York, NY",1976,$664bn,"PE, Credit, Infra",KKR North America Fund XIV,USD 20 billion,Shearer Supply,https://ir.kkr.com/news,Investor relations,,664000000000.0
+kkr & co.,https://WWW.KKR.COM,New York,1976,664B,Private Markets,North America Fund XIV,20bn,Shearer supply,https://www.kkr.com/news,press release,Case mismatch,664000000000.0
+Carlyle Group,https://www.carlyle.com,"Washington, D.C.",1987,$426 bn,Private Equity,Carlyle Partners VIII,US$ 22.0bn,Atotech,https://www.carlyle.com/media-room,Official website,,426000000000.0
+The Carlyle Group,https://carlyle.com,Washington DC,1987,"426,000,000,000",PE,Carlyle Partners VIII,22bn USD,Atotech,https://carlyle.com/news,Press release,,426000000000.0
+Apollo Global Mgmt.,https://www.apollo.com,"New York, USA",1990,$785b,Credit / PE,Apollo Fund X,,Air Lease,https://www.apollo.com/insights,Official website,abbreviation,785000000000.0
+Apollo Global Management,https://www.apollo.com,"New York, US",1990,USD 785bn,Private Equity,Apollo Fund X,--,Air Lease,https://www.apollo.com/news,Press release,duplicate entity,785000000000.0
+TPG,https://www.tpg.com,"Fort Worth, Texas",1992,$239bn,Growth Equity,TPG Partners X,$6.5bn,Coforge,https://www.tpg.com/news,Official website,,239000000000.0
+TPG Inc,https://www.tpg.com/,"Fort Worth, TX",1992,239 billion,Growth equity,TPG Partners X,6.5 Bn,Coforge Ltd,https://www.tpg.com/press,Press release,,239000000000.0
+Warburg Pincus,https://www.warburgpincus.com,"New York, NY",1966,~$83bn,Growth / PE,Warburg Pincus Global Growth 15,$14.2bn,Lenskart,https://warburgpincus.com/news,Official website,,83000000000.0
+Warburg Pincus LLC,https://warburgpincus.com,"New York, New York",1966,"83,000,000,000",Private Equity,Global Growth 15,14.2 billion USD,Lenskart,https://warburgpincus.com/media,Press release,,83000000000.0
+Bain Capital,https://www.baincapital.com,"Boston, MA",1984,$185bn,PE / VC,Bain Capital Fund XIV,$15bn,Kantar,https://www.baincapital.com/news,Official website,,185000000000.0
+Bain Capital LP,http://baincapital.com,Boston,1984,185bn,private equity,Fund XIV,15.0 billion,Kantar,https://baincapital.com/press,Press release,,185000000000.0
+General Atlantic,https://www.generalatlantic.com,"New York, USA",1980,$84bn,Growth Equity,General Atlantic Partners 12,USD 8.5bn,Coupang,https://www.generalatlantic.com/press,Official website,,84000000000.0
+General Atlantic LLC,https://generalatlantic.com,New York,1980,"84,000,000,000",Growth,Partners XII,8.5B,Coupang,https://generalatlantic.com/news,Press release,,84000000000.0
+Sequoia Capital,https://www.sequoiacap.com,"Menlo Park, CA",1972,$56bn,VC,Sequoia Fund 2024,$7.0bn,OpenAI,https://www.sequoiacap.com/updates,Official website,,56000000000.0
+Sequoia Capital India,https://www.sequoiacap.com/india,"Bengaluru, India",2006,$7bn,Venture Capital,Surge 06,7bn USD,Zepto,https://www.sequoiacap.com/india/news,Press release,regional arm,7000000000.0
+Accel,https://www.accel.com,"Palo Alto, California",1983,$18bn,VC,Accel Growth Fund VIII,$4bn,Scale AI,https://www.accel.com/updates,Official website,,18000000000.0
+ACCEL,https://accel.com,"Palo Alto, CA",1983,"18,000,000,000",Venture,Accel Growth Fund VIII,4.0 billion,ScaleAI,https://accel.com/news,Press release,,18000000000.0
+SoftBank Vision Fund,https://visionfund.com,"Tokyo, Japan",2017,$100bn,Late-stage VC,Vision Fund 3,$55bn,Nuro,https://visionfund.com/news,Official website,,100000000000.0
+SoftBank Vision Fund II,https://visionfund.com,Tokyo,2017,"100,000,000,000",VC,Vision Fund 3,55 billion USD,Nuro,https://visionfund.com/press,Press release,,100000000000.0
+Advent International,https://www.adventinternational.com,"Boston, MA",1984,$90bn,Buyout,Advent Flagship Fund 12,$25bn,McAfee,https://adventinternational.com/news,Official website,,90000000000.0
+Advent Intl.,https://adventinternational.com,Boston,1984,90bn,Private Equity,Flagship Fund XII,25.0bn,McAfee,https://adventinternational.com/press,Press release,,90000000000.0
+Everstone Capital,https://www.everstonecapital.com,Singapore / Mumbai,2006,"₹50,000 crore",Private Equity,Everstone IV,$1.2bn,Modern Foods,https://www.everstonecapital.com/news,Official website,non-USD AUM,
+Everstone Capital Advisors,https://everstonecapital.com,"Mumbai, India",2006,"5,000,000,000 INR",PE,Everstone Fund IV,1.2 Bn USD,Modern Foods,https://everstonecapital.com/media,Press release,,
+ChrysCapital,https://www.chryscapital.com,Mumbai,1999,$5bn,Growth Equity,ChrysCapital X,$2.8bn,Acko,https://www.chryscapital.com/updates,Official website,,5000000000.0
+Chrys Capital,https://chryscapital.com,"Mumbai, India",1999,5bn USD,Growth,ChrysCapital 10,2.8bn,Acko,https://chryscapital.com/news,Press release,typo spacing,5000000000.0
